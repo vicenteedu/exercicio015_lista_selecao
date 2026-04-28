@@ -47,7 +47,7 @@ public class Principal {
                 JOptionPane.showMessageDialog(null, "Dezembro");
                 break;
             default:
-                JOptionPane.showMessageDialog(null, "Erro, por favot digite um número de 1 à 12 ");
+                JOptionPane.showMessageDialog(null, "Erro, por favor digite um número de 1 à 12 ");
 
 
 
